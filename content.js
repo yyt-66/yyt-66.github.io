@@ -66,8 +66,9 @@ I'm always excited to connect with researchers, entrepreneurs, and anyone passio
       },
       logos: [
         'assets/affiliations/zju-blue.svg',
-        'assets/affiliations/zju-mechanical.png'
-      ], url: 'https://me.zju.edu.cn/'
+        'assets/affiliations/zju-mechanical-school.svg',
+        'assets/affiliations/zju-state-key-lab.svg'
+      ], logoLayout: 'stacked-fit', url: 'https://me.zju.edu.cn/'
     },
     {
       type: 'experience',
