@@ -99,6 +99,8 @@
     const list = document.querySelector('#news-list');
     list.innerHTML = items.length ? items.map(n => {
       const image = url(n.image);
+      const trophy = url(n.trophyImage);
+      const trophyMarkup = trophy ? `<img class="news-trophy" src="${esc(trophy)}" alt="${esc(local(n.trophyAlt))}" loading="lazy">` : '';
       const width = Number(n.imageWidth), height = Number(n.imageHeight);
       const dimensions = Number.isInteger(width) && width > 0 && Number.isInteger(height) && height > 0 ? ` width="${width}" height="${height}"` : '';
       const media = (Array.isArray(n.mediaLinks) ? n.mediaLinks : []).filter(m => url(m.url));
@@ -107,7 +109,7 @@
         const label = local(m.label);
         return `<a class="news-media-link${m.theme === 'dark' ? ' news-media-link--dark' : ''}" href="${esc(url(m.url))}" target="_blank" rel="noopener noreferrer" aria-label="${esc(label)}" title="${esc(label)}">${logo ? `<img src="${esc(logo)}" alt="${esc(label)}" loading="lazy">` : `<span>${esc(label)}</span>`}<span aria-hidden="true">↗</span></a>`;
       }).join('');
-      return `<article class="news-item${image ? ' news-item--illustrated' : ''}"><time>${esc(n.date)}</time><div class="news-body"><p>${url(n.url) ? link(url(n.url),local(n.text)) : esc(local(n.text))}</p>${badges ? `<div class="news-coverage"><span class="news-coverage-label">${esc(coverageLabel)}</span><div class="news-media-links" role="group" aria-label="${esc(coverageLabel)}">${badges}</div></div>` : ''}</div>${image ? `<figure class="news-image"><img src="${esc(image)}" alt="${esc(local(n.imageAlt) || defaultImageAlt)}" loading="lazy"${dimensions}></figure>` : ''}</article>`;
+      return `<article class="news-item${image ? ' news-item--illustrated' : ''}"><time>${esc(n.date)}</time><div class="news-body"><p>${url(n.url) ? link(url(n.url),local(n.text)) : esc(local(n.text))}</p>${badges ? `<div class="news-coverage"><span class="news-coverage-label">${esc(coverageLabel)}</span><div class="news-media-links" role="group" aria-label="${esc(coverageLabel)}">${badges}</div></div>` : ''}</div>${image ? `<figure class="news-image"><img src="${esc(image)}" alt="${esc(local(n.imageAlt) || defaultImageAlt)}" loading="lazy"${dimensions}>${trophyMarkup}</figure>` : ''}</article>`;
     }).join('') : `<div class="empty-row"><span class="empty-symbol" aria-hidden="true">↗</span><div><strong>${esc(t('newsEmptyTitle'))}</strong><p>${esc(t('newsEmptyText'))}</p></div></div>`;
     document.querySelector('#news-scroll-hint').textContent = local({en:'Scroll within the list for more updates ↓',zh:'在列表内上下滚动，查看更多动态 ↓'});
     list.querySelectorAll('img').forEach(img => img.addEventListener('load',syncNewsOverflow,{once:true}));

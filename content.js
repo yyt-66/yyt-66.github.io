@@ -43,6 +43,11 @@ I'm always excited to connect with researchers, entrepreneurs, and anyone passio
         en: 'Second Prize certificate for the project “Zhirou Interaction — Rapid Integration Platform for Large-Area Electronic Skin”, Zhejiang University.',
         zh: '浙江大学“智柔交互—大面积电子皮肤快速集成平台”项目创业组二等奖获奖证书'
       },
+      trophyImage: 'assets/maker-china-trophy.webp',
+      trophyAlt: {
+        en: 'Second Prize trophy in the Startup Group of the 11th “Maker China” Intelligent Bionic Robotics Competition.',
+        zh: '第十一届“创客中国”智能仿生机器人中小企业创新创业大赛创业组二等奖奖杯'
+      },
       mediaLinks: [
         {label: {en:'Xinhuanet',zh:'新华网'},logo:'assets/media/xinhua.png',url:'https://cq.news.cn/20260911/a132d50b3d3b4fe190793371ac27dae9/c.html'},
         {label: {en:'Xinhua Finance',zh:'新华财经 · 中国金融信息网'},logo:'assets/media/cnfin-hd.jpg',url:'https://www.cnfin.com/cmjj-lb/detail/20260911/4468962_1.html'},
