@@ -26,9 +26,9 @@ I'm always excited to connect with researchers, entrepreneurs, and anyone passio
     { en: 'Embodied AI', zh: '具身智能' },
     { en: 'Multimodal Perception', zh: '多模态感知' },
     { en: 'Robot Reasoning & Planning', zh: '机器人推理与规划' },
-    { en: 'Robot Foundation Models', zh: '机器人基础模型' }
+    { en: 'Foundation Models', zh: '基础模型' }
   ],
-  portrait: 'assets/portrait.jpeg',
+  portrait: 'assets/about/portrait/portrait.jpeg',
   cv: '',
   links: { scholar: '', github: 'https://github.com/yyt-66', linkedin: 'https://www.linkedin.com/in/yangtian-ye-7930b63b2/' },
   news: [
@@ -38,22 +38,22 @@ I'm always excited to connect with researchers, entrepreneurs, and anyone passio
         en: 'I led our team to win Second Prize in the Startup Group at the finals of the 11th “Maker China” Intelligent Bionic Robotics SME Innovation and Entrepreneurship Competition.',
         zh: '带领团队斩获第十一届“创客中国”智能仿生机器人中小企业创新创业大赛决赛创业组二等奖。'
       },
-      image: 'assets/证书.jpg', imageWidth: 1703, imageHeight: 2390,
+      image: 'assets/news/2026-09-maker-china/photo/证书.jpg', imageWidth: 1703, imageHeight: 2390,
       imageAlt: {
         en: 'Second Prize certificate for the project “Zhirou Interaction — Rapid Integration Platform for Large-Area Electronic Skin”, Zhejiang University.',
         zh: '浙江大学“智柔交互—大面积电子皮肤快速集成平台”项目创业组二等奖获奖证书'
       },
-      trophyImage: 'assets/maker-china-trophy.webp',
+      trophyImage: 'assets/news/2026-09-maker-china/photo/maker-china-trophy.webp',
       trophyAlt: {
         en: 'Second Prize trophy in the Startup Group of the 11th “Maker China” Intelligent Bionic Robotics Competition.',
         zh: '第十一届“创客中国”智能仿生机器人中小企业创新创业大赛创业组二等奖奖杯'
       },
       mediaLinks: [
-        {label: {en:'Xinhuanet',zh:'新华网'},logo:'assets/media/xinhua.png',url:'https://cq.news.cn/20260911/a132d50b3d3b4fe190793371ac27dae9/c.html'},
-        {label: {en:'Xinhua Finance',zh:'新华财经 · 中国金融信息网'},logo:'assets/media/cnfin-hd.jpg',url:'https://www.cnfin.com/cmjj-lb/detail/20260911/4468962_1.html'},
-        {label: {en:'People’s Daily Online',zh:'人民网'},logo:'assets/media/people.png',url:'https://cq.people.com.cn/n2/2026/0914/c367737-41695583.html'},
-        {label: {en:'People’s Daily',zh:'人民日报'},logo:'assets/media/peoples-daily-wordmark.svg',url:'https://kpzg.people.com.cn/n1/2026/0910/c404214-40795912.html'},
-        {label: {en:'ChinaVenture',zh:'投中网'},logo:'assets/media/chinaventure-trimmed.png',url:'https://www.chinaventure.com.cn/news/64-20260909-393183.html'}
+        {label: {en:'Xinhuanet',zh:'新华网'},logo:'assets/news/2026-09-maker-china/media/xinhua.png',url:'https://cq.news.cn/20260911/a132d50b3d3b4fe190793371ac27dae9/c.html'},
+        {label: {en:'Xinhua Finance',zh:'新华财经 · 中国金融信息网'},logo:'assets/news/2026-09-maker-china/media/cnfin-hd.jpg',url:'https://www.cnfin.com/cmjj-lb/detail/20260911/4468962_1.html'},
+        {label: {en:'People’s Daily Online',zh:'人民网'},logo:'assets/news/2026-09-maker-china/media/people.png',url:'https://cq.people.com.cn/n2/2026/0914/c367737-41695583.html'},
+        {label: {en:'People’s Daily',zh:'人民日报'},logo:'assets/news/2026-09-maker-china/media/peoples-daily-wordmark.svg',url:'https://kpzg.people.com.cn/n1/2026/0910/c404214-40795912.html'},
+        {label: {en:'ChinaVenture',zh:'投中网'},logo:'assets/news/2026-09-maker-china/media/chinaventure-trimmed.png',url:'https://www.chinaventure.com.cn/news/64-20260909-393183.html'}
       ]
     }
   ],
@@ -70,9 +70,9 @@ I'm always excited to connect with researchers, entrepreneurs, and anyone passio
         zh: '师从[杨赓教授](https://person.zju.edu.cn/gengy)，在[杨华勇院士](https://person.zju.edu.cn/0089022)团队开展研究'
       },
       logos: [
-        'assets/affiliations/zju-blue.svg',
-        'assets/affiliations/zju-mechanical-school.svg',
-        'assets/affiliations/zju-state-key-lab.svg'
+        'assets/affiliations/shared/zju-blue.svg',
+        'assets/affiliations/2025-09-zju/logo/zju-mechanical-school.svg',
+        'assets/affiliations/2025-09-zju/logo/zju-state-key-lab.svg'
       ], logoLayout: 'stacked-fit', url: 'https://me.zju.edu.cn/'
     },
     {
@@ -81,7 +81,7 @@ I'm always excited to connect with researchers, entrepreneurs, and anyone passio
       role: { en: 'Research Intern', zh: '研发实习生' },
       organization: { en: 'Fourier', zh: '上海傅利叶智能科技股份有限公司' },
       detail: { en: 'Wearable robotic exoskeletons, teleoperation systems, and humanoid locomotion', zh: '机器人穿戴式外骨骼、遥操作系统及人形机器人运动控制' },
-      logo: 'assets/affiliations/fourier-full.svg', url: 'https://www.fftai.com/'
+      logo: 'assets/affiliations/2024-10-fourier/logo/fourier-full.svg', url: 'https://www.fftai.com/'
     },
     {
       type: 'education',
@@ -89,7 +89,7 @@ I'm always excited to connect with researchers, entrepreneurs, and anyone passio
       role: { en: 'Visiting Student', zh: '访问学生' },
       organization: { en: 'National University of Singapore', zh: '新加坡国立大学（NUS）' },
       programme: { en: 'AI and LLMs Programme', zh: 'AI and LLMs Programme' },
-      logo: 'assets/affiliations/nus.svg', url: 'https://www.nus.edu.sg/'
+      logo: 'assets/affiliations/2024-02-nus/logo/nus.svg', url: 'https://www.nus.edu.sg/'
     },
     {
       type: 'education',
@@ -100,9 +100,9 @@ I'm always excited to connect with researchers, entrepreneurs, and anyone passio
       programme: { en: 'MOE “Top-notch Plan 2.0” Mechanics Summer School', zh: '教育部“拔尖计划2.0”力学暑校' },
       detail: { en: 'Supervised by [Prof. Hongtao Wang](https://person.zju.edu.cn/htw), with the team led by [Academician Wei Yang](https://person.zju.edu.cn/yangwei)', zh: '师从王洪涛教授，在杨卫院士团队中开展研究' },
       logos: [
-        'assets/affiliations/zju-blue.svg',
-        'assets/affiliations/zju-saa-transparent.png',
-        'assets/affiliations/zju-xmech.png'
+        'assets/affiliations/shared/zju-blue.svg',
+        'assets/affiliations/2022-07-zju/logo/zju-saa-transparent.png',
+        'assets/affiliations/2022-07-zju/logo/zju-xmech.png'
       ], url: 'http://saa.zju.edu.cn/'
     },
     {
@@ -112,7 +112,7 @@ I'm always excited to connect with researchers, entrepreneurs, and anyone passio
       organization: { en: 'Zhejiang University of Technology', zh: '浙江工业大学' },
       department: { en: 'College of Mechanical Engineering', zh: '机械工程学院' },
       programme: { en: 'Robotics Engineering', zh: '机器人工程专业' },
-      logo: 'assets/affiliations/zjut.png', logoTheme: 'monochrome', url: 'https://www.zjut.edu.cn/'
+      logo: 'assets/affiliations/2021-09-zjut/logo/zjut.png', logoTheme: 'monochrome', url: 'https://www.zjut.edu.cn/'
     }
   ],
   research: [
@@ -133,7 +133,7 @@ I'm always excited to connect with researchers, entrepreneurs, and anyone passio
         "imitation-learning",
         "haptics"
       ],
-      "image": "assets/CoverFigforFVACT.png",
+      "image": "assets/research/representative/fv-act/cover/CoverFigforFVACT.png",
       "imageFit": "contain",
       "imageWidth": 2000,
       "imageHeight": 1125,
@@ -162,7 +162,7 @@ I'm always excited to connect with researchers, entrepreneurs, and anyone passio
         "sensors",
         "haptics"
       ],
-      "image": "assets/large-area-introduction.png",
+      "image": "assets/research/representative/large-area-tactile/cover/large-area-introduction.png",
       "imageFit": "contain",
       "imageWidth": 2041,
       "imageHeight": 1134,
